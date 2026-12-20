@@ -22,12 +22,12 @@
 ```javascript
 const vibin = {
   name        : "Vibin Iyyappan",
-  location    : "Nagercoil, Tamil Nadu 🇮🇳",
+  location    : "Nagercoil, Tamil Nadu 🇮🇳 (open to relocate based on work)",
   degree      : "B.E. Computer Science & Engineering (Final Year, 2027)",
   college     : "Jayamatha Engineering College, Anna University",
 
   stack: [
-    "JavaScript", "Python", "React 18", "FastAPI",
+    "C", "C++", "Python", "Java", "JavaScript", "React 18", "FastAPI",
     "Groq API", "LLaMA 3.3 70B", "MongoDB Atlas",
     "PostgreSQL", "Firebase Auth", "Vercel", "Render"
   ],
@@ -52,12 +52,14 @@ const vibin = {
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 **Frontend**
 
@@ -154,7 +156,7 @@ const vibin = {
 </details>
 
 <details>
-<summary><b>🌐 Eloiacs Softwa Pvt. Ltd. — Web Development Intern &nbsp;|&nbsp; Jul 5 – Jul 25, 2025 &nbsp;|&nbsp; Nagercoil, Tamil Nadu</b></summary>
+<summary><b>🌐 Eloiacs Software Pvt. Ltd. — Web Development Intern &nbsp;|&nbsp; Jul 5 – Jul 25, 2025 &nbsp;|&nbsp; Nagercoil, Tamil Nadu</b></summary>
 
 <br/>
 
@@ -162,6 +164,17 @@ const vibin = {
 
 - 🔧 Completed a 15-day web development training covering HTML, CSS, and JavaScript fundamentals in a professional software environment.
 - 🤝 Gained practical exposure to building web pages and understanding web application structure under instructor guidance.
+
+</details>
+
+<details>
+<summary><b>🏢 Sakthi Software — Trainee &nbsp;|&nbsp; Freelancing company (AI, web and billing software)</b></summary>
+
+<br/>
+
+- 👨‍💻 Working as a trainee employee in a team that delivers AI, web and billing software projects.
+- 🌐 Built the company website for Sakthi Software.
+- 🎓 Took part in college workshops conducted with the CEO.
 
 </details>
 
@@ -173,12 +186,9 @@ const vibin = {
 
 | Project | Stack | Highlights |
 |:-------:|:-----:|:----------:|
-| 🎯 [**PitchForge AI**](https://pitchforge-self.vercel.app) — AI Pitch Deck Generator | React 18 · Vite · FastAPI · Groq · MongoDB · PostgreSQL · Firebase Auth · Vercel · Render | Conversational AI → validates idea → 7 questions → full investor deck · Real-time streaming · 15+ field auto-verify · Drag-and-drop · 10-step undo · PDF+PPTX export · Shareable 8-char IDs · 4 design themes |
-| 📚 [**Leaflet**](https://leaflet-pdf-to-ecourse.vercel.app) — PDF to E-Course Platform | React 18 · Vite · FastAPI · Groq · MongoDB Atlas · Firebase Auth · PyMuPDF · Vercel · Render | Built end-to-end in 5 days · PDF → chapters → topics → lessons · 4-worker parallel AI pipeline · RAG chatbot · Per-chapter quiz · 8 MongoDB collections · Lazy generation + caching |
-| 🧠 [**SummarAI**](https://summar-ai-textsummarizer.netlify.app) — AI Text Summarizer | JS · Groq API · LLaMA 3.3 · Netlify Functions | 4 summary modes · Secure serverless backend · Full SEO · Google Analytics · Compression ratio display |
-| 📝 [**QuizForge**](https://quizforge-ai-quiz-generator.netlify.app) — AI Quiz Generator | JS · Groq API · LLaMA 3.3 · Netlify Functions | 1–25 MCQ/T-F questions · 3 difficulty levels · AI explanations · Live progress bar & score card |
-| 🔍 [**CodeLens**](https://codelens-ai-code-explainer.netlify.app) — AI Code Explainer | JS · Groq API · LLaMA 3.3 · Netlify Functions | 25+ languages · 7 modes (Explain, ELI5, Bugs, Optimize, Format, Minify…) · Before/after byte stats |
-| 🔐 [**Academic Dashboard**](https://github.com/vibin12363/AU) — Secure Portal | HTML · CSS · JS · Web Crypto API | SHA-256 auth · Dual-token sessions · 30-state back-button lock · GPA/CGPA tracker |
+| 🎯 [**PitchForge AI**](https://pitchforge-self.vercel.app) — AI Pitch Deck Generator · [GitHub](https://github.com/vibin12363/Pitchforge) | React 18 · Vite · FastAPI · Groq · MongoDB · PostgreSQL · Firebase Auth · Vercel · Render | Conversational AI → validates idea → 7 questions → full investor deck · Real-time streaming · 15+ field auto-verify · Drag-and-drop · 10-step undo · PDF+PPTX export · Shareable 8-char IDs · 4 design themes |
+| 📚 [**Leaflet**](https://leaflet-pdf-to-ecourse.vercel.app) — PDF to E-Course Platform · [GitHub](https://github.com/vibin12363/leaflet-pdf-to-ecourse) | React 18 · Vite · FastAPI · Groq · MongoDB Atlas · Firebase Auth · PyMuPDF · Vercel · Render | Built end-to-end in 5 days · PDF → chapters → topics → lessons · 4-worker parallel AI pipeline · RAG chatbot · Per-chapter quiz · 8 MongoDB collections · Lazy generation + caching |
+| 🏎️ **Highway Rush** — Browser Car Game | HTML5 Canvas · JavaScript | Browser-based car racing game built on the HTML5 canvas |
 
 </div>
 
