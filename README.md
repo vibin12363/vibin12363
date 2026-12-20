@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vibin%20Iyyappan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Generative%20AI%20Developer%20%7C%20LLM%20Apps%20%7C%20Full-Stack%20AI%20Engineer&descAlignY=62&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vibin%20Iyyappan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%7C%20Full-Stack%20%C2%B7%20Generative%20AI%20%C2%B7%20Web%20Development&descAlignY=62&descSize=16"/>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Vibin+%F0%9F%91%8B;Generative+AI+Developer+%7C+LLM+Builder;FastAPI+%7C+React+%7C+Groq+API+%7C+RAG;Shipped+PitchForge+AI+%26+Leaflet+to+Production+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Vibin+%F0%9F%91%8B;Software+Developer+%7C+Problem+Solver;Full-Stack+%7C+Generative+AI+%7C+Web+Development;Shipped+PitchForge+AI+%26+Leaflet+to+Production+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -28,18 +28,18 @@ const vibin = {
 
   stack: [
     "C", "C++", "Python", "Java", "JavaScript", "React 18", "FastAPI",
-    "Groq API", "LLaMA 3.3 70B", "MongoDB Atlas",
-    "PostgreSQL", "Firebase Auth", "Vercel", "Render"
+    "Spring Boot", "MongoDB Atlas", "PostgreSQL", "Firebase Auth",
+    "Vercel", "Render"
   ],
 
   currentlyLearning: [
-    "Advanced RAG Pipelines & Vector Stores",
-    "AI Agents & Agentic Workflows",
-    "LangChain & LlamaIndex",
+    "Async FastAPI Backends",
+    "PostgreSQL & Supabase",
+    "RAG Pipelines & Vector Stores",
     "Google Cloud Vertex AI"
   ],
 
-  funFact : "I built & deployed Leaflet (RAG + AI pipeline) end-to-end in just 5 days 🔥",
+  funFact : "I built & deployed Leaflet, a PDF-to-e-course platform, end-to-end in just 5 days 🔥",
   motto   : () => "Build real things. Deploy them. Make them count.",
 };
 ```
