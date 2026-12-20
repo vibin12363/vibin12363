@@ -188,7 +188,6 @@ const vibin = {
 |:-------:|:-----:|:----------:|
 | 🎯 [**PitchForge AI**](https://pitchforge-self.vercel.app) — AI Pitch Deck Generator · [GitHub](https://github.com/vibin12363/Pitchforge) | React 18 · Vite · FastAPI · Groq · MongoDB · PostgreSQL · Firebase Auth · Vercel · Render | Conversational AI → validates idea → 7 questions → full investor deck · Real-time streaming · 15+ field auto-verify · Drag-and-drop · 10-step undo · PDF+PPTX export · Shareable 8-char IDs · 4 design themes |
 | 📚 [**Leaflet**](https://leaflet-pdf-to-ecourse.vercel.app) — PDF to E-Course Platform · [GitHub](https://github.com/vibin12363/leaflet-pdf-to-ecourse) | React 18 · Vite · FastAPI · Groq · MongoDB Atlas · Firebase Auth · PyMuPDF · Vercel · Render | Built end-to-end in 5 days · PDF → chapters → topics → lessons · 4-worker parallel AI pipeline · RAG chatbot · Per-chapter quiz · 8 MongoDB collections · Lazy generation + caching |
-| 🏎️ **Highway Rush** — Browser Car Game | HTML5 Canvas · JavaScript | Browser-based car racing game built on the HTML5 canvas |
 
 </div>
 
